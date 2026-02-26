@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>SILENT SHIELD | Anonymous Personal Safety</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#cc0000",
+                        "secondary" :"#191970",
+                        "background-light": "#F5F6F8",
+                        "background-dark": "#101622",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .glass-nav {
+            background: rgb(16, 22, 34, 0.8);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0);
+        }
+        .hero-gradient {
+            background: radial-gradient(circle at 50% 50%, rgba(10, 71, 194, 0.15) 0%, rgba(174, 255, 0, 0) 70%);
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 antialiased selection:bg-primary selection:text-white">
+<!-- Navigation -->
+<nav class="fixed top-0 w-full z-50 glass-nav">
+<div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="text-primary">
+<span class="material-symbols-outlined text-4xl font-bold">shield_person</span>
+</div>
+<span class="text-xl font-black tracking-tighter text-white uppercase">Silent Shield</span>
+</div>
+<div class="hidden md:flex items-center gap-10">
+<a class="text-sm font-medium text-slate-400 hover:text-white transition-colors" href="#problem">Problem</a>
+<a class="text-sm font-medium text-slate-400 hover:text-white transition-colors" href="#prototype">Prototype</a>
+<a class="text-sm font-medium text-slate-400 hover:text-white transition-colors" href="#team">Team</a>
+
+<button class="bg-primary hover:bg-primary/90 text-white px-6 py-2.5 rounded-lg text-sm font-bold transition-all transform hover:scale-105">
+                    Join Us
+                </button>
+</div>
+</div>
+</nav>
+<section class="relative pt-32 pb-20 lg:pt-100 lg:pb-300 overflow-hidden hero-gradient">
+<div class="max-w-7xl mx-auto px-6 relative z-10 text-center">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 border border-primary/30 text-primary text-xs font-bold uppercase tracking-widest mb-6">
+<span class="relative flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
+</span>
+                The Future of Personal Safety
+            </div>
+<h1 class="text-5xl lg:text-8xl font-black text-white leading-[1.1] tracking-tight mb-8">
+                WHEN FEAR TAKES YOUR VOICE, <span class="text-primary">SILENT SHIELD SPEAKS FOR YOU</span>
+</h1>
+<p class="text-lg lg:text-xl text-slate-400 max-w-2xl mx-auto mb-10 leading-relaxed">
+                The world's first truly anonymous personal safety platform. 
+                Protecting individuals through secure, encrypted data collection without compromising identity.
+            </p>
+<div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+<a class="w-full sm:w-auto bg-primary hover:bg-primary/90 text-white px-8 py-4 rounded-lg text-base font-bold transition-all shadow-lg shadow-primary/20" href="#prototype">
+                    View Prototype
+                </a>
+</div>
+</div>
+</section>
+<section class="py-24 bg-white/5 border-y border-white/5" id="problem">
+<div class="max-w-7xl mx-auto px-6">
+<div class="grid lg:grid-cols-2 gap-16 items-center">
+<div>
+<h2 class="text-primary font-bold uppercase tracking-widest text-sm mb-4">WHEN HARASSMENT HAPPENS</h2>
+<h3 class="text-4xl lg:text-5xl font-bold text-white mb-8 leading-tight">VICTIMS OFTEN CAN'T</h3>
+<div class="space-y-6">
+<div class="flex gap-4">
+<div class="bg-primary/20 p-2 rounded-lg h-fit text-primary">
+<span class="material-symbols-outlined">Call</span>
+</div>
+<div>
+<h4 class="text-white font-bold mb-1">Call for help</h4>
+<p class="text-slate-400 text-sm leading-relaxed">Victims and witnesses often remain silent due to the risk of exposure and potential personal consequences.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="bg-primary/20 p-2 rounded-lg h-fit text-primary">
+<span class="material-symbols-outlined">dangerous</span></span>
+</div>
+<div>
+<h4 class="text-white font-bold mb-1">Speak or scream without increasing risk</h4>
+<p class="text-slate-400 text-sm leading-relaxed">Current systems rely on manual reporting, leading to critical delays when seconds matter most.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="bg-primary/20 p-2 rounded-lg h-fit text-primary">
+<span class="material-symbols-outlined">location_on</span>
+</div>
+<div>
+<h4 class="text-white font-bold mb-1">Share their location in time</h4>
+<p class="text-slate-400 text-sm leading-relaxed">Safety shouldn't come at the cost of your digital footprint and personal data privacy.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+<div class="bg-background-dark border border-white/10 p-8 rounded-xl flex flex-col justify-between group hover:border-primary transition-colors">
+<div>
+<span class="material-symbols-outlined text-primary text-4xl mb-4">group</span>
+<div class="text-4xl font-black text-white mb-2">1 in 3</div>
+</div>
+<p class="text-slate-400 text-sm">women worldwide experience violence</p>
+</div>
+<div class="bg-background-dark border border-white/10 p-8 rounded-xl flex flex-col justify-between group hover:border-primary transition-colors">
+<div>
+<span class="material-symbols-outlined text-primary text-4xl mb-4">report_off</span>
+<div class="text-4xl font-black text-white mb-2">75%</div>
+</div>
+<p class="text-slate-400 text-sm">of cases are never reported</p>
+</div>
+<div class="bg-background-dark border border-white/10 p-8 rounded-xl col-span-full flex items-center gap-6 group hover:border-primary transition-colors">
+<div class="text-primary">
+<span class="material-symbols-outlined text-5xl">Person</span>
+</div>
+<div>
+<div class="text-2xl font-bold text-white">260M+ </div>
+<p class="text-slate-400 text-sm">have faced sexual violence by a non-partner</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<section class="py-24 bg-card-dark/20" id="prototype">
+<div class="max-w-7xl mx-auto px-6 text-center">
+<div class="mb-12">
+<h2 class="text-primary font-bold tracking-widest uppercase text-sm mb-3">Live Experience</h2>
+<h3 class="text-3xl md:text-4xl font-bold mb-4">Figma Prototype</h3>
+<p class="text-slate-400 max-w-2xl mx-auto">Explore the intuitive user interface designed for crisis moments. Simple, fast, and secure.</p>
+</div>
+<div class="relative max-w-5xl mx-auto aspect-video bg-background-dark border border-border-dark rounded-2xl overflow-hidden group">
+<img class="w-full h-full object-cover opacity-60" data-alt="Figma prototype showing mobile app interface" src="15/"></a>
+<div class="absolute inset-0 flex items-center justify-center">
+</button>
+</div>
+<div class="absolute bottom-6 left-6 right-6 flex justify-between items-center bg-background-dark/80 backdrop-blur p-4 rounded-xl border border-border-dark">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">design_services</span>
+<span class="font-medium text-sm">LEARN MORE ABOUT SILENT SHIELD</span>
+</div>
+<button class="bg-white text-primary hover:bg-slate-100 px-10 py-5 rounded-lg text-lg font-black transition-all transform hover:scale-105 shadow-2xl flex items-center gap-3">
+                    <span class="material-symbols-outlined">arrow_forward</span>
+                    <a href="https://www.figma.com/proto/1SYELfz1BODPknhulihJua/Silent-Shield?node-id=1-2058&t=spx7XdxKNhn8xl7w-1&starting-point-node-id=1%3A2058">Click here to try</a>
+</button>
+</div>
+</div>
+</section>
+</section>
+<div class="absolute top-0 left-0 w-full h-full opacity-5 pointer-events-none" style="background-image: radial-gradient(circle at 2px 2px, white 1px, transparent 0); background-size: 24px 24px;"></div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-20 bg-primary overflow-hidden relative">
+<div class="absolute top-0 right-0 -mt-20 -mr-20 opacity-20">
+<span class="material-symbols-outlined text-[300px] text-white select-none">analytics</span>
+ analytics
+    </span>
+  </div>
+  <div class="max-w-7xl mx-auto px-6 relative z-10">
+<div class="flex flex-col lg:flex-row items-center justify-between gap-10">
+<div class="text-white max-w-xl text-center lg:text-left">
+<h3 class="text-3xl lg:text-4xl font-black mb-4 uppercase tracking-tight">Dive Deep into the Vision</h3>
+<p class="text-white/80 text-lg">Download our full innovation deck to see the roadmap, technology stack, and market analysis.</p>
+</div>
+<button class="bg-white text-primary hover:bg-slate-100 px-10 py-5 rounded-lg text-lg font-black transition-all transform hover:scale-105 shadow-2xl flex items-center gap-3">
+                    <span class="material-symbols-outlined">arrow_forward</span>
+                    <a href="https://drive.google.com/file/d/1Xgkls79RTnPEjQKSlgS5RpvvZ5uwcpAx/view?usp=sharing">View Innovation Slides</a>
+</button>
+</div>
+</div>
+</section>
+<section class="py-24" id="team">
+<div class="max-w-7xl mx-auto px-6">
+<div class="text-center mb-20">
+<h2 class="text-primary font-bold uppercase tracking-widest text-sm mb-4">The Innovators</h2>
+<h3 class="text-4xl lg:text-5xl font-bold text-white">Meet the Founders</h3>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+<div class="group text-center">
+<div class="relative mb-6 inline-block">
+<div class="absolute inset-0 bg-primary rounded-2xl rotate-6 group-hover:rotate-12 transition-transform opacity-20"></div>
+<div class="relative h-64 w-64 lg:h-56 lg:w-56 overflow-hidden rounded-2xl border border-white/10 bg-slate-800">
+<img src="15/bammy.jpg"/>
+</div>
+</div>
+<h4 class="text-xl font-bold text-white mb-1">Chayanis Nithirathaya</h4>
+<p class="text-primary font-medium text-sm mb-3">CEO &amp; Founder</p>
+<p class="text-slate-500 text-xs px-4">bammynithirathaya@gmail.com</p>
+</div>
+<div class="group text-center">
+<div class="relative mb-6 inline-block">
+<div class="absolute inset-0 bg-primary rounded-2xl -rotate-3 group-hover:-rotate-6 transition-transform opacity-20"></div>
+<div class="relative h-64 w-64 lg:h-56 lg:w-56 overflow-hidden rounded-2xl border border-white/10 bg-slate-800">
+<img src="15/nott.jpg"/>
+</div>
+</div>
+<h4 class="text-xl font-bold text-white mb-1">Paphatphong Chongchana</h4>
+<p class="text-primary font-medium text-sm mb-3">Software Developer</p>
+<p class="text-slate-500 text-xs px-4">prapatpong2008@gmail.com</p>
+</div>
+<div class="group text-center">
+<div class="relative mb-6 inline-block">
+<div class="absolute inset-0 bg-primary rounded-2xl rotate-3 group-hover:rotate-6 transition-transform opacity-20"></div>
+<div class="relative h-64 w-64 lg:h-56 lg:w-56 overflow-hidden rounded-2xl border border-white/10 bg-slate-800">
+<img src="15/rocker.jpg"/>
+</div>
+</div>
+<h4 class="text-xl font-bold text-white mb-1">Nanlaphat Kampanchana</h4>
+<p class="text-primary font-medium text-sm mb-3">Software Developer</p>
+<p class="text-slate-500 text-xs px-4">rockerlspd7274@gmail.com</p>
+</div>
+<div class="group text-center">
+<div class="relative mb-6 inline-block">
+<div class="absolute inset-0 bg-primary rounded-2xl -rotate-6 group-hover:-rotate-12 transition-transform opacity-20"></div>
+<div class="relative h-64 w-64 lg:h-56 lg:w-56 overflow-hidden rounded-2xl border border-white/10 bg-slate-800">
+<img  src="15/moji2.jpg"/>
+</div>
+</div>
+<h4 class="text-xl font-bold text-white mb-1">Phensiri Yoktri</h4>
+<p class="text-primary font-medium text-sm mb-3">Finance Manager</p>
+<p class="text-slate-500 text-xs px-4">pensiri.ie2551@gmail.com</p>
+</div>
+<div class="group text-center">
+<div class="relative mb-6 inline-block">
+<div class="absolute inset-0 bg-primary rounded-2xl -rotate-6 group-hover:-rotate-12 transition-transform opacity-20"></div>
+<div class="relative h-64 w-64 lg:h-56 lg:w-56 overflow-hidden rounded-2xl border border-white/10 bg-slate-800">
+<img  src="15/piano.jpg"/>
+</div>
+</div>
+<h4 class="text-xl font-bold text-white mb-1">Phatthira Thongderm</h4>
+<p class="text-primary font-medium text-sm mb-3">Marketing Officer</p>
+<p class="text-slate-500 text-xs px-4">phatthira.290852@gmail.com</p>
+</div>
+<div class="group text-center">
+<div class="relative mb-6 inline-block">
+<div class="absolute inset-0 bg-primary rounded-2xl -rotate-6 group-hover:-rotate-12 transition-transform opacity-20"></div>
+<div class="relative h-64 w-64 lg:h-56 lg:w-56 overflow-hidden rounded-2xl border border-white/10 bg-slate-800">
+<img src="15/PHRAWA.jpg"/>
+</div>
+</div>
+<h4 class="text-xl font-bold text-white mb-1">Patita Jarangget</h4>
+<p class="text-primary font-medium text-sm mb-3">Margeting Manager</p>
+<p class="text-slate-500 text-xs px-4">2552phraewa@gmail.com</p>
+</div>
+</section>
+<section class="py-24 bg-white/5 border-t border-white/5">
+<div class="max-w-7xl mx-auto px-6">
+<div class="grid lg:grid-cols-2 gap-20">
+<div>
+<h3 class="text-4xl font-bold text-white mb-6">Secure Your Future</h3>
+<p class="text-slate-400 mb-10 text-lg leading-relaxed">We are currently in active discussions with venture partners and city safety stakeholders. Reach out to join our journey in redefining personal security.</p>
+<div class="space-y-6">
+<div class="flex items-center gap-4 text-slate-400">
+<span class="material-symbols-outlined text-primary">mail</span>
+                            prapatpong2008@gmail.com
+                        </div>
+<div class="flex items-center gap-4 text-slate-400">
+<span class="material-symbols-outlined text-primary">location_on</span>
+                            Surin,Thailand
+                        </div>
+<div class="flex gap-4 pt-6">
+<a class="h-10 w-10 rounded-lg bg-white/5 flex items-center justify-center hover:bg-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-white">public</span>
+</a>
+<a class="h-10 w-10 rounded-lg bg-white/5 flex items-center justify-center hover:bg-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-white">description</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<footer class="py-12 border-t border-white/5 bg-background-dark">
+<div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-2xl">shield_person</span>
+<span class="text-sm font-black tracking-tighter text-white uppercase">Silent Shield</span>
+</div>
+<p class="text-slate-500 text-sm">© 2024 Silent Shield. All rights reserved. Secure and Anonymous by Design.</p>
+<div class="flex gap-8">
+<a class="text-xs text-slate-500 hover:text-white transition-colors" href="#">Privacy Policy</a>
+<a class="text-xs text-slate-500 hover:text-white transition-colors" href="#">Terms of Service</a>
+</div>
+</div>
+</footer>
+</body></html>
